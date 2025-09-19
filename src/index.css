@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --catolica-blue: #020659;
+  --catolica-light-blue: #022873;
+}
+
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: #0f172a;
+}
